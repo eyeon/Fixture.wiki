@@ -1,0 +1,2 @@
+## I am designer, how can I help?
+Nice Fixture needs a lot of assets to make it look more like an industry standard raster graphics editor. Please create an issue and discuss what assets you are going to make before starting working on it. 
