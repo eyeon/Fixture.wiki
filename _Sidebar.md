@@ -1,3 +1,7 @@
 1. [Home](https://github.com/eyeon/Fixture/wiki)
 2. [Motivation](https://github.com/eyeon/Fixture/wiki/Motivation)
 3. [Installation](https://github.com/eyeon/Fixture/wiki/Installation)
+4. [Contributing](https://github.com/eyeon/Fixture/wiki/Contributing)
+   * [Users](https://github.com/eyeon/Fixture/wiki/Users)
+   * [Designers](https://github.com/eyeon/Fixture/wiki/Designers)
+   * [Developer](https://github.com/eyeon/Fixture/wiki/Developer)
