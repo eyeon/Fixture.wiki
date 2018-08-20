@@ -1,0 +1,2 @@
+## How can I help Fixture as an user?
+As a user you can help Fixture grow by testing the latest builds and reporting the bugs using github's inbuilt [issue tracker](https://github.com/eyeon/Fixture/issues).
